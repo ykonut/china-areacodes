@@ -1,0 +1,9 @@
+# Runtime data downloaded by scripts/areacodes_cli.py
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
